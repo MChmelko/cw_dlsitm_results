@@ -1,0 +1,150 @@
+Device: cuda
+GPU: AMD Radeon RX 7800 XT
+ROCm: 7.2.53211
+Dataset shape: (7500, 824)
+Class counts: [1000 1000 1000 1000 3500]
+Training dataset size: 4500
+Validation dataset size: 1500
+Testing dataset size: 1500
+CNN(
+  (features): Sequential(
+    (0): Conv1d(1, 14, kernel_size=(12,), stride=(1,), padding=same)
+    (1): ReLU()
+    (2): MaxPool1d(kernel_size=5, stride=2, padding=0, dilation=1, ceil_mode=False)
+    (3): Conv1d(14, 14, kernel_size=(12,), stride=(1,), padding=same)
+    (4): ReLU()
+    (5): MaxPool1d(kernel_size=5, stride=2, padding=0, dilation=1, ceil_mode=False)
+    (6): Conv1d(14, 14, kernel_size=(12,), stride=(1,), padding=same)
+    (7): ReLU()
+    (8): MaxPool1d(kernel_size=5, stride=2, padding=0, dilation=1, ceil_mode=False)
+    (9): Conv1d(14, 14, kernel_size=(12,), stride=(1,), padding=same)
+    (10): ReLU()
+    (11): MaxPool1d(kernel_size=5, stride=2, padding=0, dilation=1, ceil_mode=False)
+    (12): Conv1d(14, 14, kernel_size=(12,), stride=(1,), padding=same)
+    (13): ReLU()
+    (14): MaxPool1d(kernel_size=5, stride=2, padding=0, dilation=1, ceil_mode=False)
+  )
+  (dropout): Dropout(p=0.6, inplace=False)
+  (classifier): Sequential(
+    (0): Linear(in_features=308, out_features=512, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=512, out_features=5, bias=True)
+  )
+)
+Parameters: 170419
+Epoch: 1/100, Loss: 1.441, Validation F1: 0.127
+Epoch: 2/100, Loss: 1.436, Validation F1: 0.127
+Epoch: 3/100, Loss: 1.376, Validation F1: 0.127
+Epoch: 4/100, Loss: 1.188, Validation F1: 0.324
+Epoch: 5/100, Loss: 1.083, Validation F1: 0.463
+Epoch: 6/100, Loss: 0.850, Validation F1: 0.784
+Epoch: 7/100, Loss: 0.539, Validation F1: 0.818
+Epoch: 8/100, Loss: 0.358, Validation F1: 0.823
+Epoch: 9/100, Loss: 0.290, Validation F1: 0.858
+Epoch: 10/100, Loss: 0.240, Validation F1: 0.958
+Epoch: 11/100, Loss: 0.212, Validation F1: 0.953
+Epoch: 12/100, Loss: 0.184, Validation F1: 0.922
+Epoch: 13/100, Loss: 0.179, Validation F1: 0.949
+Epoch: 14/100, Loss: 0.169, Validation F1: 0.967
+Epoch: 15/100, Loss: 0.157, Validation F1: 0.971
+Epoch: 16/100, Loss: 0.138, Validation F1: 0.960
+Epoch: 17/100, Loss: 0.129, Validation F1: 0.973
+Epoch: 18/100, Loss: 0.121, Validation F1: 0.948
+Epoch: 19/100, Loss: 0.116, Validation F1: 0.978
+Epoch: 20/100, Loss: 0.114, Validation F1: 0.970
+Epoch: 21/100, Loss: 0.112, Validation F1: 0.934
+Epoch: 22/100, Loss: 0.112, Validation F1: 0.968
+Epoch: 23/100, Loss: 0.094, Validation F1: 0.974
+Epoch: 24/100, Loss: 0.099, Validation F1: 0.981
+Epoch: 25/100, Loss: 0.098, Validation F1: 0.981
+Epoch: 26/100, Loss: 0.088, Validation F1: 0.972
+Epoch: 27/100, Loss: 0.094, Validation F1: 0.964
+Epoch: 28/100, Loss: 0.084, Validation F1: 0.979
+Epoch: 29/100, Loss: 0.086, Validation F1: 0.951
+Epoch: 30/100, Loss: 0.083, Validation F1: 0.976
+Epoch: 31/100, Loss: 0.076, Validation F1: 0.968
+Epoch: 32/100, Loss: 0.077, Validation F1: 0.974
+Epoch: 33/100, Loss: 0.086, Validation F1: 0.972
+Epoch: 34/100, Loss: 0.075, Validation F1: 0.982
+Epoch: 35/100, Loss: 0.089, Validation F1: 0.981
+Epoch: 36/100, Loss: 0.065, Validation F1: 0.975
+Epoch: 37/100, Loss: 0.067, Validation F1: 0.972
+Epoch: 38/100, Loss: 0.073, Validation F1: 0.981
+Epoch: 39/100, Loss: 0.075, Validation F1: 0.979
+Epoch: 40/100, Loss: 0.069, Validation F1: 0.974
+Epoch: 41/100, Loss: 0.066, Validation F1: 0.978
+Epoch: 42/100, Loss: 0.064, Validation F1: 0.980
+Epoch: 43/100, Loss: 0.067, Validation F1: 0.981
+Epoch: 44/100, Loss: 0.069, Validation F1: 0.976
+Epoch: 45/100, Loss: 0.063, Validation F1: 0.974
+Epoch: 46/100, Loss: 0.072, Validation F1: 0.965
+Epoch: 47/100, Loss: 0.071, Validation F1: 0.979
+Epoch: 48/100, Loss: 0.067, Validation F1: 0.954
+Epoch: 49/100, Loss: 0.063, Validation F1: 0.982
+Epoch: 50/100, Loss: 0.056, Validation F1: 0.983
+Epoch: 51/100, Loss: 0.057, Validation F1: 0.985
+Epoch: 52/100, Loss: 0.061, Validation F1: 0.986
+Epoch: 53/100, Loss: 0.055, Validation F1: 0.961
+Epoch: 54/100, Loss: 0.063, Validation F1: 0.987
+Epoch: 55/100, Loss: 0.061, Validation F1: 0.968
+Epoch: 56/100, Loss: 0.044, Validation F1: 0.984
+Epoch: 57/100, Loss: 0.063, Validation F1: 0.959
+Epoch: 58/100, Loss: 0.057, Validation F1: 0.985
+Epoch: 59/100, Loss: 0.049, Validation F1: 0.984
+Epoch: 60/100, Loss: 0.050, Validation F1: 0.976
+Epoch: 61/100, Loss: 0.047, Validation F1: 0.971
+Epoch: 62/100, Loss: 0.053, Validation F1: 0.978
+Epoch: 63/100, Loss: 0.047, Validation F1: 0.984
+Epoch: 64/100, Loss: 0.049, Validation F1: 0.982
+Epoch: 65/100, Loss: 0.051, Validation F1: 0.971
+Epoch: 66/100, Loss: 0.053, Validation F1: 0.983
+Epoch: 67/100, Loss: 0.047, Validation F1: 0.984
+Epoch: 68/100, Loss: 0.046, Validation F1: 0.980
+Epoch: 69/100, Loss: 0.051, Validation F1: 0.974
+Epoch: 70/100, Loss: 0.052, Validation F1: 0.982
+Epoch: 71/100, Loss: 0.043, Validation F1: 0.979
+Epoch: 72/100, Loss: 0.047, Validation F1: 0.979
+Epoch: 73/100, Loss: 0.043, Validation F1: 0.967
+Epoch: 74/100, Loss: 0.034, Validation F1: 0.987
+Epoch: 75/100, Loss: 0.046, Validation F1: 0.985
+Epoch: 76/100, Loss: 0.044, Validation F1: 0.975
+Epoch: 77/100, Loss: 0.048, Validation F1: 0.985
+Epoch: 78/100, Loss: 0.038, Validation F1: 0.982
+Epoch: 79/100, Loss: 0.037, Validation F1: 0.982
+Epoch: 80/100, Loss: 0.044, Validation F1: 0.984
+Epoch: 81/100, Loss: 0.049, Validation F1: 0.972
+Epoch: 82/100, Loss: 0.039, Validation F1: 0.984
+Epoch: 83/100, Loss: 0.035, Validation F1: 0.981
+Epoch: 84/100, Loss: 0.039, Validation F1: 0.985
+Epoch: 85/100, Loss: 0.043, Validation F1: 0.984
+Epoch: 86/100, Loss: 0.041, Validation F1: 0.985
+Epoch: 87/100, Loss: 0.044, Validation F1: 0.984
+Epoch: 88/100, Loss: 0.041, Validation F1: 0.977
+Epoch: 89/100, Loss: 0.038, Validation F1: 0.983
+Epoch: 90/100, Loss: 0.037, Validation F1: 0.980
+Epoch: 91/100, Loss: 0.037, Validation F1: 0.986
+Epoch: 92/100, Loss: 0.041, Validation F1: 0.986
+Epoch: 93/100, Loss: 0.043, Validation F1: 0.977
+Epoch: 94/100, Loss: 0.033, Validation F1: 0.968
+Epoch: 95/100, Loss: 0.038, Validation F1: 0.987
+Epoch: 96/100, Loss: 0.034, Validation F1: 0.980
+Epoch: 97/100, Loss: 0.035, Validation F1: 0.981
+Epoch: 98/100, Loss: 0.037, Validation F1: 0.971
+Epoch: 99/100, Loss: 0.038, Validation F1: 0.986
+Epoch: 100/100, Loss: 0.036, Validation F1: 0.978
+Best validation F1: 0.987141851482723
+
+Test results:
+              precision    recall  f1-score   support
+
+           0       0.99      0.99      0.99       200
+           1       0.98      0.98      0.98       200
+           2       0.99      0.99      0.99       200
+           3       1.00      0.98      0.99       200
+           4       0.99      0.99      0.99       700
+
+    accuracy                           0.99      1500
+   macro avg       0.99      0.99      0.99      1500
+weighted avg       0.99      0.99      0.99      1500
+
+Test F1: 0.9877836343198927
