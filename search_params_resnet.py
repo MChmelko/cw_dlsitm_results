@@ -220,7 +220,6 @@ def evaluate(model, loader):
         #macro --> average between classes
         return f1_score(actual, predictions, average="macro")
 
-# TODO: create_optimizer function that creates an optimizer with weight_decay not applied to biases
 def create_optimizer(model, learning_rate, weight_decay):
         decay = []
         no_decay = []
